@@ -7,7 +7,9 @@
 A tiny Python program (standard library only) that writes one half-asleep
 bargain with the alarm clock to `/output/entry.txt`: nine more minutes,
 paid for with a skipped shower, a run for the bus, and a promise that
-tomorrow-me will go to bed at ten.
+tomorrow-me will go to bed at ten. The program is deterministic:
+every run writes exactly the same single line, with no input and no
+dependencies beyond the standard library.
 
 Run it with:
 
